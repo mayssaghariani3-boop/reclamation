@@ -1,0 +1,121 @@
+{
+  "labels": [
+    "Bank account",
+    "Consumer & payday loan",
+    "Credit card",
+    "Credit reporting",
+    "Debt collection",
+    "Money transfer & prepaid",
+    "Mortgage",
+    "Student loan"
+  ],
+  "n_test": 9735,
+  "final_team_model": "LinearSVC",
+  "demo_team_model": "models/team_logreg.joblib",
+  "demo_monetary_model": "models/monetary_logreg.joblib",
+  "input": "normalize_for_bow(clean_text(texte))",
+  "priority_threshold": 0.6135889887809753,
+  "team_test": {
+    "LinearSVC": {
+      "exactitude": 0.8711,
+      "précision macro": 0.8469,
+      "rappel macro": 0.8381,
+      "F1 macro": 0.8422,
+      "IC bas": 0.8326,
+      "IC haut": 0.852,
+      "F1 pondéré": 0.8705,
+      "ROC-AUC": 0.9772,
+      "F1 macro validation": 0.8413
+    },
+    "Régression logistique": {
+      "exactitude": 0.8669,
+      "précision macro": 0.8345,
+      "rappel macro": 0.8424,
+      "F1 macro": 0.8382,
+      "IC bas": 0.8287,
+      "IC haut": 0.8484,
+      "F1 pondéré": 0.8668,
+      "ROC-AUC": 0.9784,
+      "F1 macro validation": 0.8393
+    },
+    "BiLSTM + attention": {
+      "exactitude": 0.8581,
+      "précision macro": 0.8164,
+      "rappel macro": 0.8386,
+      "F1 macro": 0.8263,
+      "IC bas": 0.8155,
+      "IC haut": 0.8356,
+      "F1 pondéré": 0.8588,
+      "ROC-AUC": 0.9782,
+      "F1 macro validation": 0.8344
+    },
+    "TextCNN (pré-entraîné)": {
+      "exactitude": 0.848,
+      "précision macro": 0.8062,
+      "rappel macro": 0.8322,
+      "F1 macro": 0.8173,
+      "IC bas": 0.8066,
+      "IC haut": 0.8269,
+      "F1 pondéré": 0.8481,
+      "ROC-AUC": 0.9741,
+      "F1 macro validation": 0.8164
+    },
+    "ComplementNB": {
+      "exactitude": 0.8365,
+      "précision macro": 0.8263,
+      "rappel macro": 0.7555,
+      "F1 macro": 0.7813,
+      "IC bas": 0.7696,
+      "IC haut": 0.7922,
+      "F1 pondéré": 0.8315,
+      "ROC-AUC": 0.9667,
+      "F1 macro validation": 0.782
+    }
+  },
+  "monetary_test": {
+    "Régression logistique": {
+      "PR-AUC": 0.4494,
+      "ROC-AUC": 0.9074,
+      "seuil": 0.6136,
+      "précision": 0.3752,
+      "rappel": 0.6642,
+      "F1": 0.4795,
+      "% prioritaires": 12.5116,
+      "PR-AUC validation": 0.4616
+    },
+    "ComplementNB": {
+      "PR-AUC": 0.4088,
+      "ROC-AUC": 0.8888,
+      "seuil": 0.6754,
+      "précision": 0.3707,
+      "rappel": 0.6337,
+      "F1": 0.4678,
+      "% prioritaires": 12.0801,
+      "PR-AUC validation": 0.3961
+    },
+    "Référence : taux de l'équipe": {
+      "PR-AUC": 0.204,
+      "ROC-AUC": 0.8109,
+      "seuil": 0.236,
+      "précision": 0.2251,
+      "rappel": 0.7456,
+      "F1": 0.3458,
+      "% prioritaires": 23.4104,
+      "PR-AUC validation": 0.2278
+    },
+    "Hasard": {
+      "PR-AUC": 0.0707,
+      "ROC-AUC": 0.5
+    }
+  },
+  "team_monetary_rate_train": {
+    "Bank account": 0.2395,
+    "Consumer & payday loan": 0.0697,
+    "Credit card": 0.236,
+    "Credit reporting": 0.0104,
+    "Debt collection": 0.0115,
+    "Money transfer & prepaid": 0.2958,
+    "Mortgage": 0.0413,
+    "Student loan": 0.0506
+  }
+}
