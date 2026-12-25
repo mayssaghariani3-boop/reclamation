@@ -1,0 +1,15 @@
+# Environnements Python
+.venv/
+.env/
+.env
+
+# Données : recréées par scripts/download_data.py et par les notebooks
+data/*.zip
+data/processed/*.csv
+
+# Modèles entraînés (à revoir : certains sont assez petits pour GitHub)
+models/
+
+# Fichiers temporaires
+__pycache__/
+.ipynb_checkpoints/
