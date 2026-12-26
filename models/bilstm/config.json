@@ -1,0 +1,21 @@
+{
+  "model": "BiLSTMAttention",
+  "params": {
+    "vocab_size": 16782,
+    "n_classes": 8,
+    "emb_dim": 100,
+    "hidden": 128,
+    "dropout": 0.4
+  },
+  "labels": [
+    "Bank account",
+    "Consumer & payday loan",
+    "Credit card",
+    "Credit reporting",
+    "Debt collection",
+    "Money transfer & prepaid",
+    "Mortgage",
+    "Student loan"
+  ],
+  "max_len": 256
+}
